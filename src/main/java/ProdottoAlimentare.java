@@ -10,7 +10,8 @@ public class ProdottoAlimentare extends Prodotto {
         return dataScadenza;
     }
 
-    public String descrivii() {
+    @Override
+    public String descrivi() {
         return "[Alimentare] " + super.descrivi() + " | Scadenza: " + dataScadenza;
     }
 }
