@@ -2,7 +2,7 @@ import java.util.ArrayList;
 
 public class Magazzino {
     public static void main(String[] args) {
-        System.out.println("== MAGAZZINO ==");
+        System.out.println("== MAGAZZINO ===");
 
         ArrayList<Prodotto> prodotti = new ArrayList<>();
         prodotti.add(new Prodotto("Quaderno", 3.00, 40));
